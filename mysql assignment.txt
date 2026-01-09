@@ -1,0 +1,14 @@
+create database aliza;
+use aliza;
+create table archana(ar_id int primary key, ar_place varchar(20), ar_age int)
+select * from archana;
+insert into archana (ar_id,ar_place, ar_age) values (13,'A',56),(23,'B',44),(33,'C',88),(43,'D',90),(53,'E',45),(63,'F',55),(73,'G',23),(83,'H',48),(93,'I',13);
+select * from archana;
+update archana set ar_place='K', ar_age=90 where ar_id=3;
+select * from archana;
+update archana set ar_age=86 where ar_id=2;
+select * from archana;
+delete from archana where ar_id=23;
+delete from archana where ar_age=56;
+alter table archana add ar_class varchar (10),add ar_mark int;
+select * from archana;
