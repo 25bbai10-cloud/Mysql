@@ -1,0 +1,10 @@
+use coco;
+select * from cocomelon;
+select distinct(brand_name) from cocomelon;
+select distinct(model) from cocomelon;
+select count(distinct(model)) from cocomelon;
+select count(distinct(brand_name)) from cocomelon;
+update cocomelon set processor_brand = 'mediatek' where processor_brand='dimensity'; 
+select * from cocomelon;
+select * from cocomelon where price>200000;
+select max(price) from cocomelon ;
