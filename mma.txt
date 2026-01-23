@@ -1,0 +1,16 @@
+create database mma;
+use mma;
+select * from cookie;
+select distinct subcategory from cookie;
+select distinct category from cookie;
+select * from cookie where category = 'Technology';
+select * from cookie where subcategory='Art';
+select * from cookie where quantity > 5;
+select * from cookie where category='Technology' and quantity>5;
+select avg(sales) from cookie;
+select max(sales) from cookie;
+select * from cookie where category != 'Technology';
+select * from cookie where region != 'Central';
+select * from cookie where quantity between 5 and 7;
+select * from cookie order by profit desc;
+select * from cookie where subcategory= 'Paper' and subcategory= 'Art';
